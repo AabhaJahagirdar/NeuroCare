@@ -1,5 +1,4 @@
 # Alzheimer's Disease Classifier
-## Project of [Aabha Jahagirdar](https://github.com/AabhaJahagirdar/), [Rajnandini Shinde](https://github.com/Rajnandini-shinde/), [Vedika Patil](https://github.com/), [Salma Mulla](https://github.com/). 
 
 This project aims to find out if an MRI scan is Alzheimer's disease or not.
 It is classified according to four different stages of Alzheimer's disease.
