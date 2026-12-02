@@ -5,7 +5,7 @@ It is classified according to four different stages of Alzheimer's disease.
 1. Non Demented
 2. Very Mild Demented
 3. Mild Demented
-4. Moderate Demented
+
 
 
 _**This project can be used for medical purposes.**_
